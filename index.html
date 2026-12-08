@@ -1,0 +1,67 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="container hero-inner">
+    {%- comment -%}
+      Replace assets/images/profile-placeholder.svg with your own photo (e.g. profile.jpg,
+      square, ~600x600px, under 200 KB) and update the src below.
+    {%- endcomment %}
+    <img class="avatar" src="{{ '/assets/images/profile-placeholder.svg' | relative_url }}"
+         alt="Portrait of {{ site.title }}" width="200" height="200">
+
+    <div class="hero-text">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>{{ site.title }}</h1>
+      <p class="lead">{{ site.tagline }}</p>
+      <p>
+        I'm finishing a BEng in Industrial Engineering at Institut Teknologi Bandung (ITB),
+        graduating in January 2027. My work sits between operations research and the shop floor:
+        simulation and integer linear programming for container depot operations, OEE and
+        Six Sigma analysis in manufacturing, and supply chain work in the energy sector.
+      </p>
+      <p>
+        I'm looking for a full-time role in supply chain, procurement, logistics or operations
+        analytics, starting February 2027.
+      </p>
+      <p class="actions">
+        <a class="btn" href="{{ '/experience/' | relative_url }}">See my experience</a>
+        <a class="btn btn-ghost" href="{{ '/articles/' | relative_url }}">Read my articles</a>
+        {%- if site.email %}<a class="btn btn-ghost" href="mailto:{{ site.email }}">Email me</a>{% endif %}
+        {%- if site.linkedin %}<a class="btn btn-ghost" href="{{ site.linkedin }}" rel="me noopener">LinkedIn</a>{% endif %}
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <section class="section">
+    <h2>Skills</h2>
+    <div class="skill-groups">
+      {%- for g in site.data.skills %}
+      <div class="skill-group">
+        <h3>{{ g.group }}</h3>
+        <ul class="chips">
+          {%- for item in g.items %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+  </section>
+
+  {%- if site.posts.size > 0 %}
+  <section class="section">
+    <h2>Latest articles</h2>
+    <ul class="card-list">
+      {%- for post in site.posts limit: 3 %}
+      <li class="card">
+        <div class="card-meta"><span>{{ post.date | date: "%-d %b %Y" }}</span></div>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p><a href="{{ '/articles/' | relative_url }}">All articles &rarr;</a></p>
+  </section>
+  {%- endif %}
+</div>

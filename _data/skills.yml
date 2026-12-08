@@ -1,0 +1,25 @@
+# Shown as chips on the home page. Edit freely.
+- group: Analytics & software
+  items:
+    - Excel (advanced, macros)
+    - Python
+    - SQL
+    - Power BI
+    - SolidWorks
+- group: Operations research & improvement
+  items:
+    - Simulation
+    - Integer linear programming
+    - OEE analysis
+    - Six Sigma analysis
+- group: Working style
+  items:
+    - Project management
+    - Procurement & budgeting
+    - Negotiation
+    - Leadership
+- group: Certifications
+  items:
+    - Microsoft Office Specialist, Excel Expert
+    - Microsoft 365 Apps
+    - SolidWorks CSW Advanced

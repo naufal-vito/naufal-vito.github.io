@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img" aria-label="Sample bar chart: before and after">
+  <rect width="600" height="300" fill="#ffffff"/>
+  <line x1="60" y1="250" x2="560" y2="250" stroke="#999" stroke-width="2"/>
+  <rect x="150" y="90" width="110" height="160" fill="#9bb2b1"/>
+  <rect x="340" y="150" width="110" height="100" fill="#1f8a83"/>
+  <text x="205" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#333">Before</text>
+  <text x="395" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#333">After</text>
+  <text x="300" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#333">Sample figure (replace with your own)</text>
+</svg>

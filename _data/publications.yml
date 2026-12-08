@@ -1,0 +1,31 @@
+# Grouped lists. Each item supports these optional fields:
+#   status:  badge text, e.g. Upcoming, In preparation, Early stage
+#   when:    date line, e.g. "Nov 13 - 14, 2026"
+#   where:   place, e.g. "Hsinchu, Taiwan"
+#   title:   (required)
+#   authors: plain text; the name in `author_cite` (see _config.yml) is bolded automatically
+#   venue:   conference / publisher / journal
+#   link:    URL (adds a "View" link)
+#
+# HONESTY NOTE: only list work that really exists. For something not yet submitted,
+# use status: "In preparation" and do not invent a venue or DOI.
+
+- section: "Published"
+  items:
+    - title: "Indonesia Prodigi"
+      authors: "Oktora, N. V."        # TODO: verify author list / role
+      venue: "ITB Press (2025), book entry"
+
+    - title: "Proposed Policy and Operational Model for PT X Container Depot to Minimize Truck Turnaround Time Components Based on Simulation and Integer Linear Programming"
+      authors: "Oktora, N. V."        # TODO: add supervisors if you want them listed
+      venue: "ITB Press (2026), final project"
+
+# Example of an upcoming talk (delete the leading # on each line to use it):
+# - section: "Conferences"
+#   items:
+#     - status: "Upcoming"
+#       when: "Nov 29 - Dec 2, 2026"
+#       where: "Busan, Korea"
+#       title: "Your paper title"
+#       authors: "Oktora, N. V. and Someone, A."
+#       venue: "Conference name (ACRONYM 2026)"

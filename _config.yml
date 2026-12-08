@@ -1,0 +1,54 @@
+# =====================================================================
+# SITE-WIDE SETTINGS  (edit these first, then restart `jekyll serve`)
+# NOTE: _config.yml is only read at startup; changes need a restart.
+# =====================================================================
+title: "Naufal Vitoperisa Oktora"
+tagline: "Industrial Engineering graduate · Supply chain, logistics & operations research"
+description: "Portfolio of Naufal Vitoperisa Oktora: experience, publications and articles on supply chain, logistics and optimization."
+lang: en
+
+# Your public address. For a repo named USERNAME.github.io keep baseurl empty.
+# (For a project repo like github.com/USERNAME/portfolio use baseurl: "/portfolio".)
+url: "https://USERNAME.github.io"
+baseurl: ""
+
+# Contact links. Leave a value as "" to hide that link everywhere.
+# Tip: a public email address attracts spam; a LinkedIn link is often enough.
+email: ""
+linkedin: ""   # full URL, e.g. https://www.linkedin.com/in/your-name/
+github: ""     # full URL
+
+# How your name appears in publication author lists (it is bolded automatically)
+author_cite: "Oktora, N. V."
+
+# ---------------------------------------------------------------------
+# Build settings (you rarely need to touch these)
+# ---------------------------------------------------------------------
+permalink: /articles/:title/     # applies to posts only -> /articles/my-post/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Only plugins on GitHub Pages' allow-list work when GitHub builds the site.
+plugins:
+  - jekyll-feed      # /feed.xml  (RSS for your articles)
+  - jekyll-seo-tag   # <title>, description, Open Graph / Twitter tags
+  - jekyll-sitemap   # /sitemap.xml
+
+# Front-matter defaults: every file in _posts automatically gets layout "post",
+# so each article needs less boilerplate at the top.
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      math: false
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

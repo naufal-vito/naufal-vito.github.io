@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}</p>
+    <p class="footer-links">
+      {%- if site.email %}<a href="mailto:{{ site.email }}">Email</a>{% endif %}
+      {%- if site.linkedin %}<a href="{{ site.linkedin }}" rel="me noopener">LinkedIn</a>{% endif %}
+      {%- if site.github %}<a href="{{ site.github }}" rel="me noopener">GitHub</a>{% endif %}
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </p>
+  </div>
+</footer>

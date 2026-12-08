@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{%- comment -%} Inner pages: dark banner with title (+ optional `subtitle:` in front matter). {%- endcomment -%}
+<section class="page-banner">
+  <div class="container">
+    <h1>{{ page.title }}</h1>
+    {%- if page.subtitle %}<p>{{ page.subtitle }}</p>{% endif %}
+  </div>
+</section>
+
+<div class="container page-body">
+  {{ content }}
+</div>

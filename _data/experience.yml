@@ -1,0 +1,46 @@
+# One entry per role, newest first. Copy a block to add a role.
+# `bullets` is optional; leave it as [] to show only the summary line.
+# Rule of thumb: start bullets with a verb and include a number if you honestly have one.
+
+- role: "Research Intern"
+  org: "Global Optimizations and Innovative Logistics Lab, Yuan Ze University (Taiwan)"
+  dates: "Until Jan 2027"          # TODO: add the start month, e.g. "Sep 2026 – Jan 2027"
+  summary: "Research internship in optimization and logistics."
+  bullets: []
+
+- role: "Supply Chain Intern"
+  org: "SKK Migas"
+  dates: "May – Aug 2026"
+  summary: "Supply chain internship in the oil and gas sector."
+  bullets: []                       # TODO: add 2-3 real achievements before you apply
+
+- role: "Operational Intern"
+  org: "CLC Meratus, Semarang"
+  dates: "Jan – Mar 2026"
+  summary: "Inland container depot operations."
+  bullets:
+    - "Surveyed the depot yard layout and identified 15% more capacity than the previous plan assumed."
+    - "Built a rolling-horizon optimization model for depot operations."
+
+- role: "Process Engineer Intern"
+  org: "PT PCI / Barry Callebaut Indonesia"
+  dates: "Jul – Sep 2025"
+  summary: "Manufacturing process improvement."
+  bullets:
+    - "Benchmarked OEE and ran Six Sigma analysis on a 10-machine system."
+    - "Analysed two years of production data."
+    - "Developed a machine-learning approach to machine parameterization (projected 50% defect reduction)."
+
+- role: "Lab Assistant"
+  org: "ITB Industrial Systems Planning and Optimization Lab"
+  dates: "Jan 2025 – Mar 2026"
+  summary: "Teaching assistance and lab management (also Head of External)."
+  bullets: []
+
+- role: "Director of Procurement"
+  org: "LFM's Ganesha Exhibition Programme (student project)"
+  dates: "Aug 2024 – Apr 2025"
+  summary: "Led procurement for a student-run exhibition."
+  bullets:
+    - "Sourced 100+ assets within an IDR 15M budget and a 90-day deadline."
+    - "Negotiated a venue contract under IDR 10M."
