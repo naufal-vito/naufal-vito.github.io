@@ -9,7 +9,7 @@ lang: en
 
 # Your public address. For a repo named USERNAME.github.io keep baseurl empty.
 # (For a project repo like github.com/USERNAME/portfolio use baseurl: "/portfolio".)
-url: "https://USERNAME.github.io"
+url: "https://naufal-vito.github.io"
 baseurl: ""
 
 # Contact links. Leave a value as "" to hide that link everywhere.
